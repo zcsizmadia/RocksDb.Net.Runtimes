@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup>
-    <RocksDbVersion>11.14.0</RocksDbVersion>
-    <RuntimesBuildNumber>1</RuntimesBuildNumber>
+    <RocksDbVersion>11.13.2</RocksDbVersion>
+    <RuntimesBuildNumber>99</RuntimesBuildNumber>
     <Version>$(RocksDbVersion).$(RuntimesBuildNumber)</Version>
   </PropertyGroup>
 </Project>
